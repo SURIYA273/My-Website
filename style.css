@@ -1,0 +1,117 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #2c3e50;
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: #1abc9c;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Sections */
+.section {
+    min-height: 100vh;
+    padding: 140px 20px 40px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 1s ease;
+}
+
+#home { background-color: #ecf0f1; }
+#about { background-color: #dfe6e9; }
+#contact { background-color: #b2bec3; }
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Buttons */
+.btn-group {
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn.secondary {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* About list */
+.about-list {
+    list-style: none;
+    padding: 0;
+}
+
+.about-list li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* Contact */
+.contact-info p {
+    font-size: 18px;
+}
